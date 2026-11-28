@@ -1,0 +1,2 @@
+# Java-Advanced-Topics-Exam-2025-2026-Lap-Timing-Analyzer-Client-Server-Unique-Numbers
+Solutions for the Advanced Topics in Programming – Java Library exam (University of Peloponnese, Summer 2025–2026): Q1 focuses on Time and LapTiming with LinkedList and Map collections for running pace analysis; Q2 implements a Maven Client–Server pair exchanging random integers and returning unique sorted numbers.
